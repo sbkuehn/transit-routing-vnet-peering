@@ -1,3 +1,8 @@
+variable "subscription_id" {
+  description = "Subscription that holds both VNets"
+  type        = string
+}
+
 variable "resource_group_name" {
   description = "Resource group containing the VNets"
   type        = string

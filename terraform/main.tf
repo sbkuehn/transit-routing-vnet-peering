@@ -6,13 +6,14 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "~> 3.100"
+      version = "~> 4.0"
     }
   }
 }
 
 provider "azurerm" {
-  features { }
+  features {}
+  subscription_id = var.subscription_id
 }
 
 data "azurerm_virtual_network" "vnet_west" {
